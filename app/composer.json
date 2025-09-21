@@ -1,0 +1,13 @@
+{
+    "name": "sergey.zhuk/app",
+    "description": "Receive crypto",
+    "require": {
+        "temporal/sdk": "^2.15",
+        "moneyphp/money": "^4.7"
+    },
+    "autoload": {
+      "psr-4": {
+        "App\\": "src"
+      }
+    }
+}
